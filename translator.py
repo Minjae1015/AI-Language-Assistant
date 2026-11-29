@@ -52,7 +52,7 @@ def translate_text(text, source, target):
 
 # AI 문장 분석
 def analyze_sentence(sentence):
-    print(" \n \nAI Sentence Analysis")
+    print(" \n \nAI Sentence Analysis:")
 
     # 글자 수
     character_count = len(sentence)
@@ -226,12 +226,13 @@ while True:
         input(" \n \nPress Enter to return to the menu")
         continue
 
-    print(f"Loaded {len(text)} input successful")
+    print("--------------------------------- ")
+    print(f" \n \n Loaded {len(text)} input successful ")
 
     source = lang_codes[languages[source_choice]]
     target = lang_codes[languages[target_choice]]
 
-    print(" \nTranslating")
+    print(" \n\n Translating....")
 
     # 번역 실행 및 기록 
     try:
