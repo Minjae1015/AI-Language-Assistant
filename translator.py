@@ -4,7 +4,7 @@ import urllib.request
 import urllib.parse
 import spacy
 
-# 사용할 언어
+# Languages
 languages = {
     "1": "Korean",
     "2": "English",
@@ -25,7 +25,7 @@ lang_codes = {
     "Spanish": "es"
 }
 
-# DeepL 언어 코드
+# DeepL codes
 deepl_source = {
     "ko": "KO", "en": "EN", "ja": "JA",
     "zh-CN": "ZH", "fr": "FR", "de": "DE", "es": "ES"
@@ -36,20 +36,46 @@ deepl_target = {
     "zh-CN": "ZH-HANS", "fr": "FR", "de": "DE", "es": "ES"
 }
 
-# DeepL API 키
 DEEPL_KEY = os.environ.get("DEEPL_KEY")
 
-# 파일 및 기록 설정
+# File paths
 base_dir = os.path.dirname(os.path.abspath(__file__))
 input_file = os.path.join(base_dir, "input.txt")
 history_file = os.path.join(base_dir, "history.txt")
 history = []
 
-# spaCy 모델 불러오기
-nlp = spacy.load("en_core_web_sm")
+# spaCy models + simple cache so we don't reload them every time
+spacy_models = {
+    "ko": "ko_core_news_sm",
+    "en": "en_core_web_sm",
+    "ja": "ja_core_news_sm",
+    "zh-CN": "zh_core_web_sm",
+    "fr": "fr_core_news_sm",
+    "de": "de_core_news_sm",
+    "es": "es_core_news_sm"
+}
+
+_loaded_nlp = {}
 
 
-# API 번역
+def get_nlp_model(lang_code):
+    if lang_code in _loaded_nlp:
+        return _loaded_nlp[lang_code]
+
+    model_name = spacy_models.get(lang_code, "en_core_web_sm")
+    try:
+        nlp = spacy.load(model_name)
+    except OSError:
+        print(f"Warning: spaCy model '{model_name}' not installed. Falling back to 'en_core_web_sm'.")
+        if "en_core_web_sm" not in _loaded_nlp:
+            _loaded_nlp["en_core_web_sm"] = spacy.load("en_core_web_sm")
+        nlp = _loaded_nlp["en_core_web_sm"]
+
+    _loaded_nlp[lang_code] = nlp
+    return nlp
+
+
+# DeepL API call
 def translate_text(text, source, target):
     if not DEEPL_KEY:
         raise Exception("DEEPL_KEY is not set")
@@ -72,14 +98,15 @@ def translate_text(text, source, target):
     return result["translations"][0]["text"]
 
 
-# 문장 분석
-def analyze_sentence(sentence):
+# Sentence analysis
+def analyze_sentence(sentence, lang_code="en"):
+    nlp = get_nlp_model(lang_code)
     print("\n\nAI Sentence Analysis")
 
     character_count = len(sentence)
     word_count = len(sentence.split())
 
-    print("Characters :", character_count)
+    print("\nCharacters :", character_count)
     print("Words :", word_count)
 
     doc = nlp(sentence)
@@ -99,12 +126,13 @@ def analyze_sentence(sentence):
         print("Entities : None")
 
     if sentence.endswith("?"):
-        print("Sentence type : Question")
+        print("\nSentence type : Question")
     elif sentence.endswith("!"):
-        print("Sentence type : Exclamation")
+        print("\nSentence type : Exclamation")
     else:
-        print("Sentence type : Statement")
+        print("\nSentence type : Statement")
 
+    # Quick tone check
     positive_words = [
         "good", "great", "happy", "love", "like",
         "좋아", "좋은", "행복", "사랑"
@@ -161,7 +189,7 @@ while True:
             for original, result in history:
                 print(f"\n[{count}]")
                 print("Original :", original)
-                print("Result :", result)
+                print("\nResult :", result)
                 count += 1
         input("\n\nPress Enter to return to the menu")
         continue
@@ -208,7 +236,7 @@ while True:
         print("Please try again")
         continue
 
-    # 원본 언어
+    # Pick source language
     while True:
         print("\n\nSelect the source language")
         for num, name in languages.items():
@@ -218,7 +246,7 @@ while True:
             break
         print("Please try again")
 
-    # 번역할 언어
+    # Pick target language
     while True:
         print("\n\nSelect the target language")
         for num, name in languages.items():
@@ -233,7 +261,7 @@ while True:
         input("\n\nPress Enter to return to the menu")
         continue
 
-    # input.txt 읽기
+    # Read input.txt
     if not os.path.exists(input_file):
         print("\n\nError: input.txt not found.")
         input("\n\nPress Enter to return to the menu")
@@ -250,7 +278,7 @@ while True:
     source = lang_codes[languages[source_choice]]
     target = lang_codes[languages[target_choice]]
 
-    # 100단어씩 나누어 번역 후 합치기
+    # Chunk into 100 words before sending to DeepL
     words = text.split()
     translated_parts = []
 
@@ -264,26 +292,26 @@ while True:
 
         print("\n--------------------------------------------------------------------------")
         print("\nTranslation result:")
-        print(translated)
+        print("\n" +translated)
         print("\n--------------------------------------------------------------------------")
 
-        analyze_sentence(translated)
+        analyze_sentence(translated, target)
         print("\n--------------------------------------------------------------------------")
 
         print("\nBefore translation:")
-        print("Characters :", len(text))
+        print("\nCharacters :", len(text))
         print("Words :", len(text.split()))
         print("\n--------------------------------------------------------------------------")
 
         print("\nAfter translation:")
-        print("Characters :", len(translated))
+        print("\nCharacters :", len(translated))
         print("Words :", len(translated.split()))
         print("\n--------------------------------------------------------------------------")
 
         history.append((text, translated))
 
         with open(history_file, "a", encoding="utf-8") as file:
-            file.write("Original : " + text + "\n")
+            file.write("Original : " + text + "\n\n")
             file.write("Result : " + translated + "\n")
             file.write("-" * 30 + "\n")
 

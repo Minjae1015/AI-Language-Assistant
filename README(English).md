@@ -1,5 +1,5 @@
 # AI-Language-Assistant
-A custom AI translation program powered by the Google Translate API and Deep Translator / DeepL API. Starting as an AI translator, the goal is to expand it into a versatile tool for tasks such as academic papers and text summarization.
+A custom AI translation program powered by the Google Translate API, Deep Translator / DeepL API and NLP services. Starting as an AI translator, the goal is to expand it into a versatile tool for tasks such as academic papers and text summarization.
 
 # Project Motivation
 Through my experience studying abroad in countries like the UK and France, I saw firsthand that not only I, but also many other students and even some teachers struggle with language barriers. I started developing this project to help ease those challenges. Because language plays a major role in international environments—from basic everyday communication to emails and long documents—my goal is to build an AI-based translation program that can support as many of these needs as possible.
@@ -15,12 +15,13 @@ Through my experience studying abroad in countries like the UK and France, I saw
 - spaCy (NLP)
 
 ## Preview
-![Screenshot](https://github.com/Minjae1015/AI-Language-Assistant/blob/95a2006807705c972d44144598f54185c8bffa72/Screenshot%202026-12-27%20at%2001.23.50.png)
+![Screenshot](https://github.com/Minjae1015/AI-Language-Assistant/blob/ce402dde6fc8eb595284b97e518645710f239d44/Screenshot%202026-12-28%20at%2000.04.31.png)
 
 ## Version History
 
 ### Version 2.2
-- Integrated spaCy NLP for improved text analysis and processing
+- Integrated spaCy NLP for improved text analysis and processing for each language
+- Enhanced UI (User Interface)
 
 ### Version 2.1
 - Changed the interface language for better accessibility
