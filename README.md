@@ -10,13 +10,26 @@
 - 간단한 방식으로 번역 가능: 쉽고 간편한 UI
 
 ## 기술
-- 구글 번역기 API
+- Python 3
 - DeepL API
+- spaCy (NLP)
 
 ## 실행 모습
-![image alt](https://github.com/Minjae1015/AI-Language-Assistant/blob/416bc3f8076dd8f5a5f24f4e4219139aa66dd787/Screenshot%202026-08-31%20at%2019.33.01.png)
+![image alt](https://github.com/Minjae1015/AI-Language-Assistant/blob/95a2006807705c972d44144598f54185c8bffa72/Screenshot%202026-12-27%20at%2001.23.50.png)
 
-## 버전 기록
+## 버전 기록    
+
+### Version 2.2
+- spaCy NLP 서비스 적용으로 향상된 번역 성능
+
+### Version 2.1
+- 접근성을 위해 언어 변경
+- DeepL API 적용으로 향상된 성능
+- 더 간단하고 정돈된 인터페이스
+
+### Version 2.0
+- AI 기능으로 문장 분석 기능 추가
+- 인공지능을 활용해 여러 기능 확장 가능
 
 ### Version 1.9
 - 입력과 출력 단어와 글자 개수 분석 기능 추가
@@ -57,12 +70,37 @@
 - 구글 번역기와 딥 번역기의 API를 이용한 기본적인 번역 프로그램
 
 ## 다운로드 및 실행 방법 
-### Git을 이용하여 다운로드 
+
+### 1. Git을 이용하여 다운로드 
 터미널(또는 CMD)을 열고 아래 명령어를 입력하여 저장소를 복제합니다.
 ```bash
 git clone [https://github.com/Minjae1015/AI-Language-Assistant.git](https://github.com/Minjae1015/AI-Language-Assistant.git)
 cd AI-Language-Assistant
+```
 
+### 2. Python 패키지 및 spaCy 모델 설치
+Python 3(`python3` 및 `pip`)가 설치되어 있는지 확인합니다. 이 스크립트는 기본 내장 모듈(`os`, `json`, `urllib.request`, `urllib.parse`)과 함께 `spacy` 및 영어 언어 모델(`en_core_web_sm`)을 사용합니다.
+```bash
+pip install spacy
+python3 -m spacy download en_core_web_sm
+```
 
+### 3. macOS SSL 인증서 설치 (필요한 경우)
+macOS에서 Python을 새로 설치한 후 HTTPS 요청 시 SSL 인증서 오류가 발생하면 아래 명령어로 인증서 설치 스크립트를 실행합니다. (예: Python 3.12 기준)
+```bash
+/Applications/Python\ 3.12/Install\ Certificates.command
+```
 
+### 4. DeepL API 키 설정
+현재 터미널 세션에서 `DEEPL_KEY` 환경 변수를 설정합니다.
+```bash
+export DEEPL_KEY="your_deepl_api_key_here"
+```
+macOS(`zsh`)에서 터미널을 새로 열 때마다 자동으로 적용되게 하려면 위 `export` 줄을 `~/.zshrc` 파일에 추가한 뒤 `source ~/.zshrc`로 적용합니다.
 
+### 5. `input.txt` 준비 및 실행
+프로젝트 폴더 안에 번역할 내용을 담은 `input.txt` 파일을 생성한 뒤 스크립트를 실행합니다.
+```bash
+python3 your_script_name.py
+```
+`[1] Translate` 선택 시 `input.txt` 파일이 없거나 비어 있으면 안내 메시지를 출력한 뒤 메뉴로 돌아갑니다.

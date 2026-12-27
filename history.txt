@@ -13,3 +13,36 @@
 원본 : 나는 학생이다
 결과 : i am a student
 ------------------------------
+Original : 나는 학생이다
+Result : I am a student.
+------------------------------
+Original : 走吧走吧
+Result : 가자, 가자
+------------------------------
+Original : 씨발
+Result : Fuck
+------------------------------
+Original : real, pero su significado depende del contexto (lubricación natural, flujo del ciclo menstrual, excitación o eyaculación femenina).
+Result : true, but its meaning depends on the context (natural lubrication, menstrual flow, arousal, or female ejaculation).
+------------------------------
+Original : real, pero su significado depende del contexto (lubricación natural, flujo del ciclo menstrual, excitación o eyaculación femenina).
+Result : true, but its meaning depends on the context (natural lubrication, menstrual flow, arousal, or female ejaculation).
+------------------------------
+Original : Sí, la vagina puede producir un fluido de aspecto cremoso o blanquecino, pero no se trata de "crema", sino de secreciones naturales del cuerpo.
+Result : 네, 질에서는 크림처럼 보이거나 희끄무레한 분비물이 나올 수 있지만, 이는 ‘크림’이 아니라 신체의 자연스러운 분비물입니다.
+------------------------------
+Original : The article explains a research referring to varying perspectives towards AI based translation tools from students majoring in English translation. These students were asked 3 questions, primarily regarding their opinions on the impacts AI will bring to the AI translation industry,​​ and how they are utilizing such models. The result revealed that senior students trust more in the accuracy than the freshmen, however the research also concluded that senior students are more hesitant about the ratio of courses on AI based tools in the curriculum, and tend to have stronger concerns regarding their future professions. Additionally, understanding students' hesitancy toward current curriculum provides valuable insights into how educational tools should be designed to fill the gap between theoretical instructions and real life technology. This article links to my research in a crucial way, since it directly illustrates the aspects of AI based translation tools from students who major in the translation professi
+Result : 이 기사는 영어 번역 전공 학생들이 AI 기반 번역 도구에 대해 갖는 다양한 관점을 다룬 연구를 설명한다. 이 학생들에게는 주로 AI가 번역 산업에 미칠 영향에 대한 의견과, 이러한 모델을 어떻게 활용하고 있는지에 관한 3가지 질문이 제시되었다. 연구 결과, 고학년 학생들이 신입생들보다 번역 정확도에 대해 더 큰 신뢰를 보이는 것으로 나타났으나, 동시에 고학년 학생들이 교육 과정 내 AI 기반 도구 관련 수업 비율에 대해 더 주저하는 모습을 보였으며, 향후 진로에 대한 우려도 더 큰 경향이 있는 것으로 결론지었습니다. 또한, 현재 교육 과정에 대한 학생들의 주저함을 이해하는 것은 이론적 교육과 실제 기술 간의 격차를 메우기 위해 교육 도구를 어떻게 설계해야 하는지에 대한 귀중한 통찰력을 제공한다. 이 기사는 번역학을 전공하는 학생들의 관점에서 AI 기반 번역 도구의 다양한 측면을 직접적으로 보여주기 때문에, 필자의 연구와 중요한 연관성을 지닌다.
+------------------------------
+Original : The article explains a research referring to varying perspectives towards AI based translation tools from students majoring in English translation. These students were asked 3 questions, primarily regarding their opinions on the impacts AI will bring to the AI translation industry,​​ and how they are utilizing such models. The result revealed that senior students trust more in the accuracy than the freshmen, however the research also concluded that senior students are more hesitant about the ratio of courses on AI based tools in the curriculum, and tend to have stronger concerns regarding their future professions. Additionally, understanding students' hesitancy toward current curriculum provides valuable insights into how educational tools should be designed to fill the gap between theoretical instructions and real life technology. This article links to my research in a crucial way, since it directly illustrates the aspects of AI based translation tools from students who major in the translation professi
+Result : 이 기사는 영어 번역 전공 학생들이 AI 기반 번역 도구에 대해 갖는 다양한 관점을 다룬 연구를 설명한다. 이 학생들에게는 주로 AI가 번역 산업에 미칠 영향에 대한 의견과, 이러한 모델을 어떻게 활용하고 있는지에 관한 3가지 질문이 제시되었다. 연구 결과, 고학년 학생들이 신입생들보다 번역 정확도에 대해 더 큰 신뢰를 보이는 것으로 나타났으나, 동시에 고학년 학생들이 교육 과정 내 AI 기반 도구 관련 수업 비율에 대해 더 주저하는 모습을 보였으며, 향후 진로에 대한 우려도 더 큰 경향이 있다는 결론을 내렸다. 또한, 현재 교육 과정에 대한 학생들의 주저함을 이해하는 것은 이론적 교육과 실제 기술 간의 격차를 메우기 위해 교육 도구를 어떻게 설계해야 하는지에 대한 귀중한 통찰력을 제공합니다. 이 기사는 번역학을 전공하는 학생들의 관점에서 AI 기반 번역 도구의 다양한 측면을 직접적으로 보여주기 때문에, 저의 연구와 중요한 연관성을 지닙니다.
+------------------------------
+Original : i am an international student
+Result : 저는 유학생입니다.
+------------------------------
+Original : i am an international student
+Result : 저는 유학생입니다.
+------------------------------
+Original : The article begins by asserting that the majority of the international students often face challenges regarding language barriers, and in order to address these problems, higher education institutions are beginning to consider the application of Artificial Intelligence to the field of education from a positive aspect. Scientists have conducted a brief research on different effects AI has on education to international students, in terms of adaptive testing, personalized experiences and prediction of analysis while they also concern major risks AI can bring up to this field concerning data privacy, ethical issues and excessive reliance on it. It eventually claims that such technology provides international students with insight to a broader perspective by breaching present language barriers and offering insights to integrating AI to the international education field. This clearly relates to my research, as it provides evidence to the need to implement customized education in order for several international students to overcome language barriers and reach improved language proficiency. It also simultaneously clarifies important limitations such as privacy and ethical concerns which are some crucial factors to put into account for my project. This article bolsters my research and my thinking since it articulates that AI can contribute to overcoming linguistic challenges many foreign students face when it comes to higher academic curriculums. It also shares the core idea of considering possible downsides of such integration, which exists as a sensitive factor especially in international communities where differing backgrounds and cultures unite and get along together, with appropriate gratitude and respect to each other.
+Result : 이 기사는 대다수의 유학생들이 종종 언어 장벽과 관련된 어려움에 직면하고 있다고 주장하며, 이러한 문제를 해결하기 위해 고등교육 기관들이 긍정적인 관점에서 교육 분야에 인공지능을 적용하는 방안을 모색하기 시작했다고 전한다. 과학자들은 적응형 평가, 맞춤형 학습 경험, 분석 예측 등 인공지능이 유학생 교육에 미치는 다양한 영향에 대해 간략한 연구를 수행하는 한편, 데이터 개인정보 보호, 윤리적 문제, 인공지능에 대한 과도한 의존과 관련하여 이 분야에 초래할 수 있는 주요 위험 요소들에 대해서도 우려를 표명했다. 결국 이 글은 다음과 같이 주장한다. 이러한 기술은 현재의 언어 장벽을 허물고 국제 교육 분야에 AI를 접목하는 방안에 대한 통찰력을 제공함으로써, 유학생들에게 더 넓은 시각을 열어줍니다. 이는 많은 유학생들이 언어 장벽을 극복하고 언어 능력을 향상시키기 위해서는 맞춤형 교육을 도입해야 할 필요성에 대한 근거를 제시한다는 점에서, 제 연구와 명확한 관련이 있습니다. 또한 이 기술은 제 프로젝트에서 고려해야 할 중요한 요소인 개인정보 보호 및 윤리적 문제와 같은 주요 한계점들도 동시에 명확히 밝혀줍니다. 이 논문은 AI가 언어 장벽을 극복하는 데 기여할 수 있음을 분명히 제시함으로써, 제 연구와 사고를 뒷받침해 줍니다. 많은 유학생들이 고등 교육 과정에서 직면하는 언어적 어려움. 또한, 이러한 통합이 초래할 수 있는 잠재적 단점을 고려해야 한다는 핵심적인 관점을 제시하는데, 이는 서로 다른 배경과 문화를 가진 사람들이 서로에 대한 적절한 감사와 존중을 바탕으로 하나로 어우러져 공존하는 국제 사회에서 특히 민감한 요소로 작용한다.
+------------------------------
