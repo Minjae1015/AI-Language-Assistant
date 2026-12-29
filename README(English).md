@@ -15,13 +15,15 @@ Through my experience studying abroad in countries like the UK and France, I saw
 - spaCy (NLP)
 
 ## Preview
-![Screenshot](https://github.com/Minjae1015/AI-Language-Assistant/blob/ce402dde6fc8eb595284b97e518645710f239d44/Screenshot%202026-12-28%20at%2000.04.31.png)
+![Screenshot](https://github.com/Minjae1015/AI-Language-Assistant/blob/ed1e376202503a9a9ee43959ca067f1818e4a319/Screenshot%202026-12-29%20at%2018.38.24.png)
 
 ## Version History
 
 ### Version 2.2
 - Integrated spaCy NLP for improved text analysis and processing for each language
 - Enhanced UI (User Interface)
+- GROQ AI API summarization
+- Fix tone check
 
 ### Version 2.1
 - Changed the interface language for better accessibility

@@ -15,13 +15,15 @@
 - spaCy (NLP)
 
 ## 실행 모습
-![image alt](https://github.com/Minjae1015/AI-Language-Assistant/blob/ce402dde6fc8eb595284b97e518645710f239d44/Screenshot%202026-12-28%20at%2000.04.31.png)
+![image alt](https://github.com/Minjae1015/AI-Language-Assistant/blob/ed1e376202503a9a9ee43959ca067f1818e4a319/Screenshot%202026-12-29%20at%2018.39.02.png)
 
 ## 버전 기록    
 
 ### Version 2.2
 - spaCy NLP 서비스 적용으로 향상된 언어별 번역 성능
 - 프로그램 인터페이스 개선
+- GROQ AI API 요약 기능 추가
+- 어조 검사 수정
 
 ### Version 2.1
 - 접근성을 위해 언어 변경
